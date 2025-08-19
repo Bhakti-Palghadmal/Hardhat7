@@ -1,4 +1,3 @@
-Here’s a complete **README.md** draft for your project repo 👇
 
 ---
 
